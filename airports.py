@@ -15,3 +15,5 @@ airports = [
 for airport in airports:
     airport["ELEVATION_M"] = feet_to_metres(airport["ELEVATION_FT"])
     print(airport["CODE"], airport["ELEVATION_FT"], round(airport["ELEVATION_M"], 1))
+
+print(airports[2])
