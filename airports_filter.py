@@ -1,6 +1,6 @@
 import pandas as pd
 
-METRES_PER_FOOT = 0.3048  # metrs per foot
+METRES_PER_FOOT = 0.3048  # meters per foot
 
 
 def feet_to_metres(length_ft):
